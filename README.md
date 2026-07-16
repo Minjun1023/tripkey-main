@@ -12,6 +12,14 @@ TripKey는 이 단절을 없앱니다.
 
 ---
 
+## 시연 영상
+
+[![TripKey 시연 영상](https://drive.google.com/thumbnail?id=1ag8xylEabYzrhwyIA4XuvWWPkrxX-3k4&sz=w1200)](https://drive.google.com/file/d/1ag8xylEabYzrhwyIA4XuvWWPkrxX-3k4/view)
+
+> 이미지를 클릭하면 시연 영상(Google Drive)으로 이동합니다.
+
+---
+
 ## 기술 스택
 
 | 레이어 | 기술 |
